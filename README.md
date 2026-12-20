@@ -38,17 +38,6 @@ See [docs/OPS.md](docs/OPS.md).
 - Linux Workshop RAM still wants a `srcds` restart after a big pull.
 - Join Clinic is a different repo. This is boot. That is the player join.
 
-## Factory
-
-On the author machine: `pstack` + `cursor-team-kit` via `.cursor/settings.json`. Project skills only `workshop-puller` and `verify-workshop-puller`. Do not vendor the home skill library.
-
-```powershell
-powershell -File tools/control-workshoppuller.ps1 doctor
-powershell -File tools/control-workshoppuller.ps1 fail-smoke
-```
-
-`pull-proof` needs a real SteamCMD run and `local/PULL_PROOF.md`.
-
 ## License
 
 MIT. See [LICENSE](LICENSE).
